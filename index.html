@@ -2,6 +2,15 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
+  <link rel="canonical" href="https://portfolio-video.github.io/forbes/">
+  <meta property="og:url" content="https://portfolio-video.github.io/forbes/">
+  <script>
+    if (location.hostname === 'competefounder-sketch.github.io') {
+      const section = /^#(milano|teaser|diretta|lavoro|backstage)$/.test(location.hash) ? location.hash : '';
+      location.replace('https://portfolio-video.github.io/forbes/' + section);
+    }
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=https://portfolio-video.github.io/forbes/"></noscript>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>ONE Tech × Forbes Italia | Portfolio video</title>
   <meta name="theme-color" content="#ffffff">
@@ -10,7 +19,7 @@
   <meta property="og:title" content="ONE Tech × Forbes Italia | Portfolio video">
   <meta property="og:description" content="Il lancio di KORE a Milano raccontato in cinque video, dal teaser alla diretta al dietro le quinte.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://competefounder-sketch.github.io/portfolio-forbes/assets/post3.jpg">
+  <meta property="og:image" content="https://portfolio-video.github.io/forbes/post3.jpg">
   <meta property="og:locale" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/segno.svg">
