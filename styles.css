@@ -9,13 +9,9 @@ button:focus-visible,a:focus-visible{outline:3px solid #7052df;outline-offset:4p
 svg{width:1.15rem;height:1.15rem;display:block}
 .defs{width:0;height:0;position:absolute}
 .page{width:min(calc(100% - var(--pad) * 2),82rem);margin-inline:auto}
-.top,.identity,.share,footer,.dialogTop,.service{display:flex;align-items:center}
-.top,footer,.dialogTop{justify-content:space-between}
-.top{height:clamp(4rem,5.1vw,5.2rem)}
-.identity{font-size:1.15rem;font-weight:650;letter-spacing:-.043em;gap:.66rem}
-.identity img{width:1.9rem;height:auto}
-.top>.share{font-size:.92rem;font-weight:500;gap:.6rem;min-height:44px}
-.share:hover,footer b,.details a:hover,.card:hover h3{color:var(--red)}
+footer,.dialogTop,.service{display:flex;align-items:center}
+footer,.dialogTop{justify-content:space-between}
+footer b,.details a:hover,.card:hover h3{color:var(--red)}
 
 .hero{position:relative;overflow:hidden;background:#050522;color:white;isolation:isolate}
 .scene{position:absolute;inset:0 0 0 auto;width:55%;z-index:-1;background:#040324;overflow:hidden}
@@ -75,8 +71,6 @@ body:has(dialog[open]){overflow:hidden}
 .details h2{font-size:clamp(1.55rem,2.2vw,2rem);letter-spacing:-.035em}
 .details p{color:#494950;margin:.5rem 0 .85rem;font-size:1rem}
 .details a{display:inline-block;font-size:.94rem;font-weight:600}
-#notice{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:.8rem 1.2rem;box-shadow:0 6px 24px #0001;border-radius:6px;max-width:90vw;z-index:10;font-size:.9rem;overflow-wrap:anywhere}
-#notice:empty{display:none}
 @media (hover:hover){.card:hover img{transform:scale(1.035)}.card:hover .playControl{background:var(--red);color:white;transform:scale(1.05)}}
 
 @media(hover:hover){
@@ -89,7 +83,7 @@ body:has(dialog[open]){overflow:hidden}
 .headline{padding-block:2.4rem}.scene{width:56%}h1{font-size:8.1vw}.headline p{max-width:46%}
 }
 @media(max-width:650px){
-:root{--pad:5.25vw}.top{height:3.75rem}.identity{font-size:1rem;gap:.5rem}.identity img{width:1.65rem}.top>.share{font-size:.875rem;gap:.45rem}.share svg{width:1rem;height:1rem}
+:root{--pad:5.25vw}
 .headline{padding-block:2rem}.scene{width:53%;background:#050522}.screenPhoto{object-position:center 49%;height:100%;width:100%;object-fit:cover}
 .scene::after{background:linear-gradient(90deg,#050522 0%,#050522ba 15%,#05052215 42%,transparent 100%),linear-gradient(0deg,#050522bf,transparent 24%,transparent 78%,#05052269)}
 .location{font-size:.75rem;letter-spacing:.09em;gap:.5rem}.location i{width:18px}

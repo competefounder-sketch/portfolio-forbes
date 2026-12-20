@@ -66,9 +66,7 @@ const viewer = document.getElementById('viewer');
 const screenBox = document.getElementById('screen');
 const platform = document.getElementById('platform');
 const original = document.getElementById('original');
-const notice = document.getElementById('notice');
 let opener = null;
-let noticeTimer;
 
 function show(v) {
   const name = v.yt ? 'YouTube' : 'LinkedIn';
@@ -134,23 +132,4 @@ viewer.addEventListener('click',e=>{
 });
 window.addEventListener('popstate',showLocation);
 
-document.getElementById('sharePage').addEventListener('click',async()=>{
-  const url = location.origin+location.pathname;
-  if (navigator.share) {
-    try {
-      await navigator.share({title:document.title,url});
-      return;
-    } catch (e) {
-      if (e.name==='AbortError') return;
-    }
-  }
-  try {
-    await navigator.clipboard.writeText(url);
-    notice.textContent = 'Link copiato';
-    clearTimeout(noticeTimer);
-    noticeTimer = setTimeout(()=>notice.textContent='',2500);
-  } catch {
-    window.prompt('Copia il link al portfolio',url);
-  }
-});
 showLocation();
